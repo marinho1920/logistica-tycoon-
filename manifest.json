@@ -1,0 +1,9 @@
+{
+      "name": "Logística Tycoon",
+        "short_name": "Logística",
+          "start_url": "./",
+            "display": "standalone",
+              "background_color": "#0f131a",
+                "theme_color": "#12161f",
+                  "icons": []
+                  }
